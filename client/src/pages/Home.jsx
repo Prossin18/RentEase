@@ -110,7 +110,7 @@ function Home() {
 
             <div className="hero-image">
               <img
-                src="https://images.unsplash.com/photo-1581147036324-c1c89c2c8a7c?w=1000"
+                src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=1000"
                 alt="Tools available for rent"
               />
 
